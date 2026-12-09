@@ -19,9 +19,9 @@
 <body>
 <main>
   <h1>Política de privacidad</h1>
-  <p class="fecha">App «Indicadores» para iPhone · Vigente desde el 6 de noviembre de 2026</p>
+  <p class="fecha">App «Indicadores» para iPhone · Vigente desde el 9 de diciembre de 2026</p>
 
-  <p>Esta política explica qué información usa la app Indicadores (en adelante, «la app») y cómo la trata. En resumen: <strong>la app no recopila, no guarda en servidores propios ni comparte datos personales.</strong></p>
+  <p>Esta política explica qué información usa la app Indicadores (en adelante, «la app») y cómo la trata. En resumen: <strong>la app no pide cuenta ni recopila datos personales. Solo si creas alertas de Indicadores Pro, enviamos a un servidor lo mínimo necesario para avisarte (ver sección 4), y lo borramos cuando ya no hace falta.</strong></p>
 
   <h2>1. Datos que no recopilamos</h2>
   <p>La app no pide crear una cuenta ni solicita tu nombre, correo, ubicación, contactos, fotos ni ningún otro dato personal. No usa publicidad, herramientas de analítica ni rastreadores de terceros.</p>
@@ -31,13 +31,20 @@
     <li>Las alertas que configuras (indicador, condición y valor).</li>
     <li>Tus preferencias y los montos que ingresas en las calculadoras.</li>
   </ul>
-  <p>Esta información se guarda únicamente en tu iPhone, no se envía a nosotros y se elimina al desinstalar la app.</p>
+  <p>Esta información se guarda en tu iPhone y se elimina al desinstalar la app. Las preferencias y los montos de las calculadoras nunca salen del teléfono. Las alertas solo se envían a nuestro servidor si usas alertas de Indicadores Pro, como se explica en la sección 4.</p>
 
   <h2>3. Consulta de indicadores</h2>
   <p>Para mostrar los valores de la UF, el dólar y los demás indicadores, la app consulta los servicios públicos <a href="https://mindicador.cl">mindicador.cl</a> y <a href="https://findic.cl">findic.cl</a>, que publican datos del Banco Central de Chile. Esas consultas no incluyen datos personales; como cualquier conexión a internet, esos servicios pueden registrar técnicamente la dirección IP desde la que se conecta el dispositivo, según sus propias políticas.</p>
 
-  <h2>4. Notificaciones</h2>
-  <p>Si activas las alertas, la app te pedirá permiso para enviar notificaciones. Se generan en tu propio dispositivo; no usamos servidores de notificaciones ni identificadores de tu teléfono.</p>
+  <h2>4. Notificaciones y servidor de alertas (Indicadores Pro)</h2>
+  <p>Si activas las alertas, la app te pedirá permiso para enviar notificaciones. Para que el aviso llegue al instante, incluso con la app cerrada, un servidor de la app revisa los indicadores y te envía la notificación a través del servicio de notificaciones push de Apple (APNs). Para eso, <strong>solo si tienes Indicadores Pro y alertas activas</strong>, la app envía a nuestro servidor:</p>
+  <ul>
+    <li>el <strong>token de notificaciones</strong> de tu dispositivo (un código que entrega Apple; no es tu nombre, correo ni identificador de publicidad);</li>
+    <li>tus <strong>alertas</strong> (indicador, condición y valor límite o porcentaje) y el idioma de la app, para redactar el aviso;</li>
+    <li>la <strong>prueba de tu suscripción o compra de Indicadores Pro</strong> (la transacción firmada por Apple, que incluye su fecha de vencimiento si es una suscripción), para comprobar que Indicadores Pro está vigente. No incluye datos de pago ni tu identidad en Apple.</li>
+  </ul>
+  <p>Usamos estos datos <strong>únicamente para avisarte</strong> cuando se cumpla una alerta; no se usan para publicidad, analítica ni perfiles, y no se venden ni se comparten con terceros, salvo con Apple para entregar la notificación y con el proveedor de infraestructura del servidor (Cloudflare), que los aloja por encargo nuestro. Para limitar abusos, el servidor puede guardar durante unos minutos una huella cifrada (no reversible) de la dirección IP desde la que se conecta la app.</p>
+  <p><strong>Cuándo se borran:</strong> al eliminar o pausar todas tus alertas, o si dejas de tener Indicadores Pro, la app le pide al servidor que borre tu token, tus alertas y la prueba de suscripción. También se borran automáticamente si Apple informa que el token dejó de ser válido (por ejemplo, al desinstalar la app) y, como máximo, 30 días después del vencimiento de tu suscripción. Si no usas alertas, no se envía nada al servidor y las notificaciones se generan en tu propio teléfono.</p>
 
   <h2>5. Suscripciones y pagos</h2>
   <p>Las suscripciones a Indicadores Pro se procesan íntegramente a través de Apple (App Store). No tenemos acceso a tus datos de pago. Puedes administrar o cancelar tu suscripción en Ajustes &gt; [tu nombre] &gt; Suscripciones. El tratamiento de esos datos se rige por la <a href="https://www.apple.com/cl/legal/privacy/">política de privacidad de Apple</a>.</p>
